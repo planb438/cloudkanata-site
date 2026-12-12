@@ -1,0 +1,116 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lab Kits — CloudKanata</title>
+<meta name="description" content="Ready-to-run, hardened Kubernetes lab kits: kubeadm, Argo CD GitOps, Kyverno, Falco, Sealed Secrets, Velero and app stacks (Wiki.js, Nextcloud, Odoo). Download, follow the guide, run.">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://cloudkanata.ca/shop/">
+<link rel="icon" type="image/png" href="/favicon.png"><link rel="apple-touch-icon" href="/assets/icon-192.png">
+<meta property="og:title" content="CloudKanata Lab Kits"><meta property="og:description" content="Hardened Kubernetes lab kits you can run in an hour. Code, docs and tests included.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>:root{--bg:#0E1726;--card:#16233A;--ink:#F4F7FB;--mute:#9DB0C8;--acc:#2DD4BF;--onacc:#06201c;--line:rgba(255,255,255,.07);--line2:rgba(255,255,255,.16)}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}.c{max-width:1080px;margin:0 auto;padding:0 20px}
+nav.top{position:sticky;top:0;z-index:10;background:rgba(14,23,38,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav.top .c{display:flex;align-items:center;gap:18px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800}.brand img{width:34px;height:34px;border-radius:9px}
+.links{display:flex;gap:18px;margin-left:auto;font-size:14.5px;font-weight:600}.links a{text-decoration:none;color:var(--mute)}.links a:hover,.links a.on{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:700;font-size:15px;text-decoration:none;padding:12px 20px;border-radius:12px;border:1px solid transparent;cursor:pointer;font-family:inherit}
+.btn.p{background:var(--acc);color:var(--onacc)}.btn.s{border-color:var(--line2);color:var(--ink);background:none}.btn:hover{filter:brightness(1.08)}
+.btn.off{background:var(--line2);color:var(--mute);cursor:default}
+.hero{padding:64px 0 40px;background:radial-gradient(900px 420px at 80% -10%,#123a4a 0%,transparent 60%)}
+.eyebrow{font-size:13px;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:var(--acc)}
+h1{font-size:clamp(32px,5vw,52px);line-height:1.08;letter-spacing:-1.2px;font-weight:800;margin:10px 0 14px;max-width:820px}
+.lead{font-size:clamp(17px,2vw,19px);color:var(--mute);max-width:720px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:24px}.chip{font-size:13px;font-weight:600;padding:6px 12px;border-radius:999px;border:1px solid var(--line2);color:var(--mute)}
+section{padding:56px 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(26px,3.4vw,34px);letter-spacing:-.7px;line-height:1.15;margin:8px 0 10px}.sub{color:var(--mute);max-width:700px;margin-bottom:28px}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(270px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;display:flex;flex-direction:column}
+.card.feat{border-color:var(--acc);box-shadow:0 0 0 1px var(--acc) inset}
+.tag{display:inline-block;font-size:11.5px;font-weight:800;background:var(--acc);color:var(--onacc);border-radius:999px;padding:3px 9px;margin-bottom:10px;align-self:flex-start}
+.card h3{font-size:20px;letter-spacing:-.3px}.card .for{color:var(--mute);font-size:14.5px;margin:4px 0 14px}
+.amt{font-size:40px;font-weight:800;letter-spacing:-1px}.amt small{font-size:15px;color:var(--mute);font-weight:600;margin-left:4px}
+.card ul{list-style:none;margin:16px 0 20px;font-size:14.5px}.card li{padding:6px 0 6px 26px;position:relative;border-bottom:1px solid var(--line)}
+.card li:before{content:"✓";position:absolute;left:2px;color:var(--acc);font-weight:800}.card li.plus{color:var(--mute)}.card li.plus:before{content:"+"}
+.card .btn{margin-top:auto}.fine{font-size:12.5px;color:var(--mute);margin-top:10px;text-align:center}
+.steps{counter-reset:s;display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.step{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
+.step:before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:var(--acc);color:var(--onacc);font-weight:800;margin-bottom:12px}
+.step h3{font-size:17px;margin-bottom:4px}.step p{color:var(--mute);font-size:14.5px}
+.stacks{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.stack{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}.stack b{display:block;font-size:17px}.stack span{color:var(--mute);font-size:14px}.stack i{font-style:normal;font-size:12px;font-weight:800;color:var(--acc);display:block;margin-top:8px}
+.dfy{background:var(--card);border:1px solid var(--line2);border-radius:18px;padding:24px;display:flex;gap:20px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:10px}summary{font-weight:700;cursor:pointer}details p{color:var(--mute);margin-top:8px;font-size:15px}
+code{background:rgba(255,255,255,.07);padding:2px 6px;border-radius:6px;font-size:13.5px}
+footer{padding:36px 0 48px;border-top:1px solid var(--line);color:var(--mute);font-size:14px}footer .c{display:flex;gap:20px;flex-wrap:wrap;justify-content:space-between}footer a{text-decoration:none}
+@media(max-width:820px){.links{display:none}}
+</style><script async src="https://www.googletagmanager.com/gtag/js?id=G-WVHN1MZK85"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-WVHN1MZK85');</script>
+</head><body>
+<nav class="top"><div class="c"><a class="brand" href="/"><img src="/favicon.png" alt="" width="34" height="34">CloudKanata</a>
+<div class="links"><a href="/#services">Services</a><a class="on" href="/shop/">Lab kits</a><a href="/#proof">Proof</a><a href="/#faq">FAQ</a></div></div></nav>
+
+<header class="hero"><div class="c">
+<div class="eyebrow">Lab kits · download and run</div>
+<h1>A hardened Kubernetes lab you can run in about an hour.</h1>
+<p class="lead">The same GitOps lab I run myself, packaged with step-by-step docs, PASS/FAIL tests and business app stacks. Download it, follow <code>SETUP.md</code>, and Argo CD builds the rest from your own Git repo.</p>
+<div class="chips"><span class="chip">kubeadm + Ansible</span><span class="chip">Argo CD GitOps</span><span class="chip">Kyverno + Pod Security</span><span class="chip">Sealed Secrets</span><span class="chip">Falco</span><span class="chip">Velero</span><span class="chip">GKE + Terraform</span></div>
+</div></header>
+
+<section id="kits"><div class="c">
+<div class="eyebrow">Pick a kit</div><h2>Three kits. Buy once, keep the code.</h2>
+<p class="sub">Every kit includes the full source code, README, setup guide and scripts. Prices in USD.</p>
+<div class="grid">
+ <div class="card"><h3>Starter</h3><p class="for">Learn and practise on one machine.</p><div class="amt">$<span data-price="starter">49</span><small>USD</small></div>
+  <ul><li>3-VM lab: Terraform + kubeadm (Ansible)</li><li>Node + API server hardening, CIS report</li><li>Argo CD GitOps, Traefik, cert-manager</li><li>Pod Security + Kyverno baseline policies</li><li>Sealed Secrets: no plain-text secrets in Git</li><li>4 security labs with PASS/FAIL tests</li><li class="plus">Wiki.js stack (team wiki)</li></ul>
+  <a class="btn p" data-buy="starter" href="#">Buy Starter</a><p class="fine">Download link sent to your email</p></div>
+ <div class="card feat"><span class="tag">Most popular</span><h3>Standard</h3><p class="for">Run it in the cloud with runtime security.</p><div class="amt">$<span data-price="standard">99</span><small>USD</small></div>
+  <ul><li>Everything in Starter</li><li>GKE with Terraform, zero open ports (Cloudflare Tunnel)</li><li>Falco runtime alerts</li><li>Supply-chain lab: signed images, trusted registries</li><li>Security audit report template</li><li class="plus">Nextcloud stack (files, calendar, contacts)</li></ul>
+  <a class="btn p" data-buy="standard" href="#">Buy Standard</a><p class="fine">Download link sent to your email</p></div>
+ <div class="card"><h3>Advanced</h3><p class="for">Production habits: backups, monitoring, CKS prep.</p><div class="amt">$<span data-price="advanced">199</span><small>USD</small></div>
+  <ul><li>Everything in Standard</li><li>Velero backups + a tested restore drill</li><li>Prometheus, Grafana, Loki + email alerts</li><li>CKS practice set: 14 modules + mock exam tasks</li><li class="plus">Odoo stack (CRM, invoicing, inventory)</li></ul>
+  <a class="btn p" data-buy="advanced" href="#">Buy Advanced</a><p class="fine">Download link sent to your email</p></div>
+</div></div></section>
+
+<section><div class="c">
+<div class="eyebrow">Business app stacks</div><h2>Tools that work together, deployed by Git.</h2>
+<p class="sub">Each stack runs with its own PostgreSQL database, a private network policy, TLS, and passwords generated and sealed by one script. Nothing plain-text is stored in Git.</p>
+<div class="stacks">
+ <div class="stack"><b>📚 Wiki.js</b><span>Team wiki for runbooks and docs.</span><i>STARTER +</i></div>
+ <div class="stack"><b>☁️ Nextcloud</b><span>Files, calendar and contacts for a small team.</span><i>STANDARD +</i></div>
+ <div class="stack"><b>🧾 Odoo</b><span>CRM, invoicing and inventory.</span><i>ADVANCED</i></div>
+</div></div></section>
+
+<section><div class="c">
+<div class="eyebrow">How it works</div><h2>From payment to a running lab</h2>
+<div class="steps">
+ <div class="step"><h3>Pay securely</h3><p>Checkout is handled by Stripe. CloudKanata never sees your card.</p></div>
+ <div class="step"><h3>Get your download</h3><p>A private download link is sent to the email you used at checkout, usually within a few hours.</p></div>
+ <div class="step"><h3>Push it to your Git</h3><p>Put the kit in your own private repo and run <code>scripts/configure.sh</code>. Argo CD deploys from there.</p></div>
+ <div class="step"><h3>Run and test</h3><p>Follow <code>SETUP.md</code>. Every lab prints PASS/FAIL so you know it works.</p></div>
+</div></div></section>
+
+<section><div class="c">
+<div class="dfy"><div><div class="eyebrow">Rather not do it yourself?</div><h2 style="margin:6px 0 4px">I'll build it for you.</h2><p style="color:var(--mute)">Done-for-you setup on your servers, GKE or EKS, with an audit report and a walkthrough video.</p></div>
+<a class="btn s" href="https://www.upwork.com/services/product/development-it-deploy-a-secure-kubernetes-lab-with-kyverno-cosign-falco-1976858396539580069" target="_blank" rel="noopener">See done-for-you packages</a></div>
+</div></section>
+
+<section id="faq"><div class="c">
+<div class="eyebrow">Questions</div><h2>Before you buy</h2>
+<details><summary>What do I need to run it?</summary><p>An Ubuntu 22.04 or 24.04 machine with 16 GB+ RAM and 4+ CPU cores, or a Google Cloud account for the GKE parts (Standard and Advanced). Plus a GitHub account.</p></details>
+<details><summary>Is the code mine to keep?</summary><p>Yes. You can use and change it for yourself, your organisation and client projects you deliver. Please don't share or resell the kit.</p></details>
+<details><summary>How fast do I get it?</summary><p>The download link goes to your checkout email, usually within a few hours.</p></details>
+<details><summary>What if I get stuck?</summary><p>Email cloudkanata@gmail.com with the command you ran and the error.</p></details>
+</div></section>
+
+<footer><div class="c"><div>© 2026 CloudKanata · Adari Bain, CKS</div><div><a href="/">Home</a> · <a href="mailto:cloudkanata@gmail.com?subject=Lab%20kit%20question">cloudkanata@gmail.com</a></div></div></footer>
+
+<script>
+/* Paste each Stripe Payment Link here when it exists. Empty = button shows "Coming soon". */
+const LINKS = { starter: "", standard: "", advanced: "" };
+document.querySelectorAll('[data-buy]').forEach(a => {
+  const url = LINKS[a.dataset.buy];
+  if (url) { a.href = url; a.target = "_blank"; a.rel = "noopener"; a.addEventListener('click', () => { try { gtag('event','begin_checkout',{item_id:a.dataset.buy}); } catch (e) {} }); }
+  else { a.textContent = "Coming soon"; a.classList.add('off'); a.removeAttribute('href'); a.nextElementSibling.innerHTML = '<a href="mailto:cloudkanata@gmail.com?subject=Notify%20me%3A%20' + a.dataset.buy + '%20lab%20kit">Email me when it\'s ready</a>'; }
+});
+</script>
+</body></html>
