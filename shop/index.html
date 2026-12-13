@@ -1,6 +1,6 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lab Kits — CloudKanata</title>
-<meta name="description" content="Ready-to-run, hardened Kubernetes lab kits: kubeadm, Argo CD GitOps, Kyverno, Falco, Sealed Secrets, Velero and app stacks (Wiki.js, Nextcloud, Odoo). Download, follow the guide, run.">
+<meta name="description" content="Ready-to-run, hardened Kubernetes lab kits: kubeadm, Argo CD GitOps, Kyverno, Falco, Sealed Secrets, Velero, on your own machine, AWS or Google Cloud, plus app stacks (Wiki.js, Nextcloud, Odoo).">
 <meta name="robots" content="noindex">
 <link rel="canonical" href="https://cloudkanata.ca/shop/">
 <link rel="icon" type="image/png" href="/favicon.png"><link rel="apple-touch-icon" href="/assets/icon-192.png">
@@ -53,7 +53,7 @@ footer{padding:36px 0 48px;border-top:1px solid var(--line);color:var(--mute);fo
 <div class="eyebrow">Lab kits · download and run</div>
 <h1>A hardened Kubernetes lab you can run in about an hour.</h1>
 <p class="lead">The same GitOps lab I run myself, packaged with step-by-step docs, PASS/FAIL tests and business app stacks. Download it, follow <code>SETUP.md</code>, and Argo CD builds the rest from your own Git repo.</p>
-<div class="chips"><span class="chip">kubeadm + Ansible</span><span class="chip">Argo CD GitOps</span><span class="chip">Kyverno + Pod Security</span><span class="chip">Sealed Secrets</span><span class="chip">Falco</span><span class="chip">Velero</span><span class="chip">GKE + Terraform</span></div>
+<div class="chips"><span class="chip">kubeadm + Ansible</span><span class="chip">Argo CD GitOps</span><span class="chip">Kyverno + Pod Security</span><span class="chip">Sealed Secrets</span><span class="chip">Falco</span><span class="chip">Velero</span><span class="chip">AWS + Terraform</span><span class="chip">Google Cloud (GKE)</span></div>
 </div></header>
 
 <section id="kits"><div class="c">
@@ -63,8 +63,8 @@ footer{padding:36px 0 48px;border-top:1px solid var(--line);color:var(--mute);fo
  <div class="card"><h3>Starter</h3><p class="for">Learn and practise on one machine.</p><div class="amt">$<span data-price="starter">49</span><small>USD</small></div>
   <ul><li>3-VM lab: Terraform + kubeadm (Ansible)</li><li>Node + API server hardening, CIS report</li><li>Argo CD GitOps, Traefik, cert-manager</li><li>Pod Security + Kyverno baseline policies</li><li>Sealed Secrets: no plain-text secrets in Git</li><li>4 security labs with PASS/FAIL tests</li><li class="plus">Wiki.js stack (team wiki)</li></ul>
   <a class="btn p" data-buy="starter" href="#">Buy Starter</a><p class="fine">Download link sent to your email</p></div>
- <div class="card feat"><span class="tag">Most popular</span><h3>Standard</h3><p class="for">Run it in the cloud with runtime security.</p><div class="amt">$<span data-price="standard">99</span><small>USD</small></div>
-  <ul><li>Everything in Starter</li><li>GKE with Terraform, zero open ports (Cloudflare Tunnel)</li><li>Falco runtime alerts</li><li>Supply-chain lab: signed images, trusted registries</li><li>Security audit report template</li><li class="plus">Nextcloud stack (files, calendar, contacts)</li></ul>
+ <div class="card feat"><span class="tag">Most popular</span><h3>Standard</h3><p class="for">Run it on AWS or Google Cloud, with runtime security.</p><div class="amt">$<span data-price="standard">99</span><small>USD</small></div>
+  <ul><li>Everything in Starter</li><li>AWS: hardened kubeadm on EC2 with Terraform</li><li>Google Cloud: GKE with Terraform, zero open ports</li><li>Falco runtime alerts</li><li>Supply-chain lab: signed images, trusted registries</li><li>Security audit report template</li><li class="plus">Nextcloud stack (files, calendar, contacts)</li></ul>
   <a class="btn p" data-buy="standard" href="#">Buy Standard</a><p class="fine">Download link sent to your email</p></div>
  <div class="card"><h3>Advanced</h3><p class="for">Production habits: backups, monitoring, CKS prep.</p><div class="amt">$<span data-price="advanced">199</span><small>USD</small></div>
   <ul><li>Everything in Standard</li><li>Velero backups + a tested restore drill</li><li>Prometheus, Grafana, Loki + email alerts</li><li>CKS practice set: 14 modules + mock exam tasks</li><li class="plus">Odoo stack (CRM, invoicing, inventory)</li></ul>
@@ -90,13 +90,14 @@ footer{padding:36px 0 48px;border-top:1px solid var(--line);color:var(--mute);fo
 </div></div></section>
 
 <section><div class="c">
-<div class="dfy"><div><div class="eyebrow">Rather not do it yourself?</div><h2 style="margin:6px 0 4px">I'll build it for you.</h2><p style="color:var(--mute)">Done-for-you setup on your servers, GKE or EKS, with an audit report and a walkthrough video.</p></div>
+<div class="dfy"><div><div class="eyebrow">Rather not do it yourself?</div><h2 style="margin:6px 0 4px">I'll build it for you.</h2><p style="color:var(--mute)">Done-for-you setup on your servers, AWS or Google Cloud, with an audit report and a walkthrough video.</p></div>
 <a class="btn s" href="https://www.upwork.com/services/product/development-it-deploy-a-secure-kubernetes-lab-with-kyverno-cosign-falco-1976858396539580069" target="_blank" rel="noopener">See done-for-you packages</a></div>
 </div></section>
 
 <section id="faq"><div class="c">
 <div class="eyebrow">Questions</div><h2>Before you buy</h2>
-<details><summary>What do I need to run it?</summary><p>An Ubuntu 22.04 or 24.04 machine with 16 GB+ RAM and 4+ CPU cores, or a Google Cloud account for the GKE parts (Standard and Advanced). Plus a GitHub account.</p></details>
+<details><summary>What do I need to run it?</summary><p>An Ubuntu 22.04 or 24.04 machine with 16 GB+ RAM and 4+ CPU cores for the home lab. For the cloud parts (Standard and Advanced), an AWS account (EC2 + kubeadm) or a Google Cloud account (GKE): use either one, or both. Plus a GitHub account.</p></details>
+<details><summary>AWS or Google Cloud?</summary><p>Both are included from Standard up. Same apps and security policies on each; only the cluster layer changes. Start with the one you know, add the other later.</p></details>
 <details><summary>Is the code mine to keep?</summary><p>Yes. You can use and change it for yourself, your organisation and client projects you deliver. Please don't share or resell the kit.</p></details>
 <details><summary>How fast do I get it?</summary><p>The download link goes to your checkout email, usually within a few hours.</p></details>
 <details><summary>What if I get stuck?</summary><p>Email cloudkanata@gmail.com with the command you ran and the error.</p></details>
