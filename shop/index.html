@@ -56,13 +56,13 @@ footer{padding:36px 0 48px;border-top:1px solid var(--line);color:var(--mute);fo
 </div></header>
 
 <section id="kits"><div class="c">
-<div class="eyebrow">Pick a kit</div><h2>Starter is available now. Standard and Advanced are coming soon.</h2>
+<div class="eyebrow">Pick a kit</div><h2>Starter and Standard are available now. Advanced is coming soon.</h2>
 <p class="sub">Every kit includes the full source code, README, setup guide and scripts. Prices in USD.</p>
 <div class="grid">
  <div class="card feat"><span class="tag">Available now</span><h3>Starter</h3><p class="for">Learn and practise on one machine.</p><div class="amt">$<span data-price="starter">49</span><small>USD</small></div>
   <ul><li>3-VM lab: Terraform + kubeadm (Ansible)</li><li>Node + API server hardening, CIS report</li><li>Argo CD GitOps, Traefik, cert-manager</li><li>Pod Security + Kyverno baseline policies</li><li>Sealed Secrets: no plain-text secrets in Git</li><li>4 security labs with PASS/FAIL tests</li><li class="plus">Wiki.js stack (team wiki)</li></ul>
   <a class="btn p" data-buy="starter" href="#">Buy Starter</a><p class="fine">Download link sent to your email</p></div>
- <div class="card"><h3>Standard</h3><p class="for">Run it on AWS or Google Cloud, with runtime security.</p><div class="amt">$<span data-price="standard">99</span><small>USD</small></div>
+ <div class="card feat"><span class="tag">Available now</span><h3>Standard</h3><p class="for">Run it on AWS or Google Cloud, with runtime security.</p><div class="amt">$<span data-price="standard">99</span><small>USD</small></div>
   <ul><li>Everything in Starter</li><li>AWS: hardened kubeadm on EC2 with Terraform</li><li>Google Cloud: GKE with Terraform, zero open ports</li><li>Falco runtime alerts</li><li>Supply-chain lab: signed images, trusted registries</li><li>Security audit report template</li><li class="plus">Nextcloud stack (files, calendar, contacts)</li></ul>
   <a class="btn p" data-buy="standard" href="#">Buy Standard</a><p class="fine">Download link sent to your email</p></div>
  <div class="card"><h3>Advanced</h3><p class="for">Production habits: backups, monitoring, CKS prep.</p><div class="amt">$<span data-price="advanced">199</span><small>USD</small></div>
@@ -106,7 +106,7 @@ footer{padding:36px 0 48px;border-top:1px solid var(--line);color:var(--mute);fo
 
 <script>
 /* Paste each Stripe Payment Link here when it exists. Empty = button shows "Coming soon". */
-const LINKS = { starter: "https://buy.stripe.com/9B6cN436ebjo1B30Gi2wU00", standard: "", advanced: "" };
+const LINKS = { starter: "https://buy.stripe.com/9B6cN436ebjo1B30Gi2wU00", standard: "https://buy.stripe.com/28EaEWgX40EKdjL88K2wU01", advanced: "" };
 document.querySelectorAll('[data-buy]').forEach(a => {
   const url = LINKS[a.dataset.buy];
   if (url) { a.href = url; a.target = "_blank"; a.rel = "noopener"; a.addEventListener('click', () => { try { gtag('event','begin_checkout',{item_id:a.dataset.buy}); } catch (e) {} }); }
